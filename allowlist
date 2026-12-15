@@ -1,4 +1,4 @@
-! 2026-12-02
+! 2026-12-15
 anton.app
 apachefriends.org
 aria.microsoft.com
@@ -7,7 +7,7 @@ blooket.com
 dl.delivery.mp.microsoft.com
 dm.microsoft.com
 do.dsp.mp.microsoft.com
-events.data.microsoft.com
+@@||events.data.microsoft.com^
 forms.app
 fronius-se-iot-dm-1-telemetry.azure-devices.net
 fronius-se-iot-telemetry.azure-devices.net
@@ -62,3 +62,8 @@ api.pinterest.com
 dualstack.pinterest.map.fastly.net
 i.pinimg.com.gslb.pinterest.com
 www.pinterest.com
+client.wns.windows.com
+skydrive.wns.windows.com
+eu-v20.events.endpoint.security.microsoft.com
+g.live.com
+wcpstatic.microsoft.com
